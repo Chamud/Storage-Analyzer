@@ -30,6 +30,8 @@ python scripts/get_wiztree.py           # downloads the official WizTree portabl
 .venv\Scripts\storage-analyzer serve    # opens the UI at http://127.0.0.1:8765
 ```
 
+After setup, double-click `Storage Analyzer.bat` to open the UI (port 8799; close its window to stop).
+
 No WizTree? `storage-analyzer scan --scanner walker` uses a built-in Python walk (minutes instead of
 seconds, no admin prompt).
 
